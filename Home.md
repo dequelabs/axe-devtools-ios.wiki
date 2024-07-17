@@ -1,1 +1,1 @@
-Welcome to the axe-devtools-ios wiki!!
+Welcome to the axe-devtools-ios wiki!
